@@ -7,11 +7,12 @@ The flake exposes exactly one configuration: `amongus`.
 
 - zsh with completion, autosuggestions, and syntax highlighting
 - git, gh, gitui, fzf, ripgrep, zoxide, just
-- helix with default keymap; auto-pairs/mouse off, hidden files shown
+- helix with default keymap; auto-pairs/mouse off, hidden files and true color on
 - macOS defaults, DNS, keyboard remapping, and the Inconsolata Nerd Font
 - skhd hotkeys:
   - `ralt - a`: open Safari
-  - `ralt - s`: focus World of Warcraft if it is already running
+  - `ralt - d`: open Codex
+  - `ralt - s`: focus World of Warcraft if running, otherwise open Battle.net
   - `ralt - f`: open DeepSeek Harness
 
 No terminal, language server, or per-machine package split is managed.

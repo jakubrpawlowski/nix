@@ -32,6 +32,8 @@
                 (pkgs.writeShellScriptBin "focus-wow" ''
                   if /usr/bin/pgrep -f '[W]orld of Warcraft.app/Contents/MacOS/World of Warcraft' >/dev/null 2>&1; then
                     /usr/bin/open -b com.blizzard.worldofwarcraft
+                  else
+                    /usr/bin/open -b net.battle.app
                   fi
                 '')
               ];
@@ -87,6 +89,7 @@
               services.skhd.enable = true;
               services.skhd.skhdConfig = ''
                 ralt - a: open -a 'Safari'
+                ralt - d: open -b com.openai.codex
                 ralt - s: focus-wow
                 ralt - f: open -a 'DeepSeek Harness'
               '';
@@ -118,8 +121,11 @@
                     programs.helix.defaultEditor = true;
                     programs.helix.settings.editor = {
                       auto-pairs = false;
+                      file-picker = {
+                        hidden = false;
+                      };
                       mouse = false;
-                      file-picker.hidden = false;
+                      true-color = true;
                     };
                     programs.ripgrep.enable = true;
                     programs.zoxide.enable = true;
