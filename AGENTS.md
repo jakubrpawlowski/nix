@@ -13,6 +13,10 @@ This repository contains a Nix flake configuration for macOS (aarch64-darwin) us
 sudo darwin-rebuild switch --flake ~/projects/nix/.#amongus
 ```
 
+## Git
+
+- **Never git stage.** The human stages. Commit only when the human asks, and commit exactly what is staged.
+
 ## Architecture
 
 The flake.nix defines:
