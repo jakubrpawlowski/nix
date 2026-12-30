@@ -114,7 +114,8 @@
                 ralt - a: open -a 'Google Chrome'
                 ralt - s: open -a 'Slack'
                 ralt - d: open -a 'Microsoft Outlook'
-                ralt - f: open -a "${homeDirectory}/Applications/Home Manager Apps/kitty.app"
+                ralt - f: open -a 'Claude'
+                ralt - g: open -a "${homeDirectory}/Applications/Home Manager Apps/kitty.app"
               '';
               users.users.${username}.home = homeDirectory;
             }
@@ -289,6 +290,7 @@
                         url = "git@github-npint:om-internal/ai-agent-toolkit.git";
                       };
                       enabledPlugins."ai-agent-toolkit@omatic" = true;
+                      cleanupPeriodDays = 36500;
                       hooks = {
                         Notification = [
                           {
